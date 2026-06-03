@@ -1,0 +1,147 @@
+{
+  "games": [
+    {
+      "id": "1",
+      "name": "Liên Quân Mobile",
+      "price": 100000,
+      "originalPrice": 100000,
+      "isFree": false,
+      "isSale": false,
+      "category": "chienthuat",
+      "image": "/assets/game/lienquan.png",
+      "description": "Trận chiến MOBA 5v5 kịch tính di động cực hot hiện nay với hàng trăm vị tướng.",
+      "developer": "Garena / Timi Studio",
+      "rating": "4.5 / 5 ⭐",
+      "requirement": "Android 5.0 trở lên / iOS 10.0 trở lên, RAM tối thiểu 3GB"
+    },
+    {
+      "id": "2",
+      "name": "PUBG Mobile",
+      "price": 120000,
+      "originalPrice": 150000,
+      "isFree": false,
+      "isSale": true,
+      "category": "hanhdong",
+      "image": "/assets/game/PUBGmobile.png",
+      "description": "Game bắn súng sinh tồn đỉnh cao, nhảy dù, nhặt súng và trở thành người sống sót cuối cùng.",
+      "developer": "Tencent Games / LightSpeed",
+      "rating": "4.6 / 5 ⭐",
+      "requirement": "RAM tối thiểu 4GB, Bộ nhớ trống ít nhất 5GB"
+    },
+    {
+      "id": "3",
+      "name": "Liên Minh Huyền Thoại",
+      "price": 0,
+      "originalPrice": 0,
+      "isFree": true,
+      "isSale": false,
+      "category": "chienthuat",
+      "image": "/assets/game/lol.jpg",
+      "description": "Huyền thoại MOBA trên máy tính cá nhân, chiến thuật đồng đội và kỹ năng thượng thừa.",
+      "developer": "Riot Games / VNG Games",
+      "rating": "4.8 / 5 ⭐",
+      "requirement": "Windows 10 64-bit, CPU Intel i3, RAM 8GB, Card đồ họa GTX 660"
+    },
+    {
+      "id": "4",
+      "name": "EA SPORTS FC Online",
+      "price": 0,
+      "originalPrice": 0,
+      "isFree": true,
+      "isSale": false,
+      "category": "thethao",
+      "image": "/assets/game/FConlune.png",
+      "description": "Tựa game bóng đá mô phỏng chân thực nhất thế giới, thỏa đam mê quản lý đội bóng ngôi sao.",
+      "developer": "EA Sports / Nexon",
+      "rating": "4.4 / 5 ⭐",
+      "requirement": "Intel Core i5, RAM 8GB, Card đồ họa GTX 1050 trở lên"
+    },
+    {
+      "id": "5",
+      "name": "Grand Theft Auto V",
+      "price": 220000,
+      "originalPrice": 450000,
+      "isFree": false,
+      "isSale": true,
+      "category": "hanhdong",
+      "image": "/assets/game/GTAV.jpg",
+      "description": "Khám phá thế giới mở rộng lớn Los Santos cùng những phi vụ tội phạm thế kỷ đầy kịch tính.",
+      "developer": "Rockstar Games",
+      "rating": "4.9 / 5 ⭐",
+      "requirement": "Intel Core i5 3470, RAM 8GB, Card đồ họa GTX 660 2GB, Ổ cứng trống 100GB"
+    },
+    {
+      "id": "6",
+      "name": "Valorant",
+      "price": 0,
+      "originalPrice": 0,
+      "isFree": true,
+      "isSale": false,
+      "category": "hanhdong",
+      "image": "/assets/game/valorant.png",
+      "description": "Game bắn súng tactical góc nhìn thứ nhất kết hợp kỹ năng đặc vụ đặc sắc độc nhất vô nhị.",
+      "developer": "Riot Games",
+      "rating": "4.7 / 5 ⭐",
+      "requirement": "Intel i3-4150, RAM 4GB, Card đồ họa GeForce GT 730"
+    },
+    {
+      "id": "7",
+      "name": "FIFA 23 Edition",
+      "price": 350000,
+      "originalPrice": 700000,
+      "isFree": false,
+      "isSale": true,
+      "category": "thethao",
+      "image": "/assets/game/FIFA.jpg",
+      "description": "Trải nghiệm ngày hội bóng đá đỉnh cao thế giới với công nghệ mô phỏng siêu mượt mà.",
+      "developer": "EA Sports",
+      "rating": "4.3 / 5 ⭐",
+      "requirement": "Intel Core i5 6600K, RAM 8GB, Card đồ họa GTX 1050 Ti"
+    },
+    {
+      "id": "8",
+      "name": "Cyberpunk 2077",
+      "price": 490000,
+      "originalPrice": 490000,
+      "isFree": false,
+      "isSale": false,
+      "category": "hanhdong",
+      "image": "/assets/game/Cyber.png",
+      "description": "Hóa thân thành lính đánh thuê sửa đổi cơ thể trong thế giới tương lai hỗn loạn Night City.",
+      "developer": "CD Projekt Red",
+      "rating": "4.5 / 5 ⭐",
+      "requirement": "Intel Core i7-6700, RAM 12GB, Card đồ họa GTX 1060 6GB, Khuyến nghị ổ SSD"
+    },
+    {
+      "id": "9",
+      "name": "Đấu Trường Chân Lý",
+      "price": 0,
+      "originalPrice": 0,
+      "isFree": true,
+      "isSale": false,
+      "category": "chienthuat",
+      "image": "/assets/game/TFT.jpeg",
+      "description": "Tựa game cờ nhân phẩm tự động xếp trận chiến thuật đỉnh cao từ nhà phát hành Riot Games.",
+      "developer": "Riot Games",
+      "rating": "4.7 / 5 ⭐",
+      "requirement": "Cấu hình tương đương Liên Minh Huyền Thoại, chạy mượt trên mọi PC cơ bản"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "phone": "0123456789",
+      "password": "123"
+    },
+    {
+      "username": "longnguyen",
+      "email": "g@gmail.com",
+      "phone": "999999999999",
+      "password": "long031105",
+      "id": "WKbzqppFzPc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

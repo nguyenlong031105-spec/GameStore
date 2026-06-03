@@ -1,0 +1,7 @@
+body, html {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #1e1b4b; /* Giữ nền tối đồng màu trang chủ */
+  overflow-x: hidden;
+  width: 100%;
+}
