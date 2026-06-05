@@ -1,0 +1,22 @@
+{
+  "name": "auth-hoianh",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.16.1",
+    "json-server": "^1.0.0-beta.15",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "server": "json-server --watch database.json --port 9999",
+    "build": "react-scripts build"
+  },
+  "proxy": "http://127.0.0.1:9999",
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}

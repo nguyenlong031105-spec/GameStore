@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "phone": "0123456789",
+      "password": "123"
+    },
+    {
+      "username": "longnguyen",
+      "email": "g@gmail.com",
+      "phone": "0328941846",
+      "password": "long031105",
+      "id": "scQaTXUOep4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
