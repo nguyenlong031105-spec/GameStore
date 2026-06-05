@@ -52,7 +52,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
   return (
     <div style={{ 
       padding: '60px 20px', 
-      // 1. ĐÃ THAY ẢNH BACKGROUND CHO TOÀN BỘ PHẦN GIỎ HÀNG ĐỒNG BỘ TRANG CHỦ
+      // ẢNH BACKGROUND CHO TOÀN BỘ PHẦN GIỎ HÀNG ĐỒNG BỘ TRANG CHỦ
       backgroundImage: 'linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 27, 75, 0.85)), url("/assets/Giohang.jpeg")',
       backgroundSize: 'cover',
       backgroundPosition: 'center',
@@ -63,7 +63,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
       boxSizing: 'border-box'
     }}>
       
-      {/* Khung chứa danh sách giỏ hàng màu kính mờ */}
+      {/* Khung chứa danh sách giỏ hàng */}
       <div style={{ 
         maxWidth: '850px', 
         margin: '0 auto', 
@@ -112,7 +112,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
         </div>
       </div>
 
-      {/* ================= 2. POPUP FORM THANH TOÁN GIỎ HÀNG ĐÃ ĐƯỢC LÀM BLUR MỜ KÍNH XỊN SÒ ================= */}
+      {/* POPUP FORM THANH TOÁN GIỎ HÀNG */}
       {isCheckout && (
         <div style={{ 
           position: 'fixed', top: 0, left: 0, width: '100%', height: '100%', 
@@ -120,7 +120,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
           backdropFilter: 'blur(15px)', WebkitBackdropFilter: 'blur(15px)' // Kích hoạt hiệu ứng Blur nền kính trong suốt
         }}>
           <div style={{ 
-            backgroundColor: 'rgba(15, 23, 42, 0.75)', // Chuyển sang nền tối mờ kính
+            backgroundColor: 'rgba(15, 23, 42, 0.75)', 
             color: '#ffffff', 
             padding: '40px 45px', 
             borderRadius: '24px', 
@@ -161,7 +161,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
                 />
               </div>
 
-              {/* Trường Tên ngân hàng kèm Icon */}
+              {/* Tên ngân hàng kèm Icon */}
               <div style={{ position: 'relative' }}>
                 <span style={{ position: 'absolute', left: '16px', top: '50%', transform: 'translateY(-50%)', fontSize: '20px' }}>🏛️</span>
                 <input 
@@ -186,7 +186,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
                 />
               </div>
 
-              {/* Tổng chi phí hiển thị to rõ giữa bảng */}
+              {/* Tổng chi phí */}
               <p style={{ textAlign: 'center', color: '#ef4444', fontSize: '26px', fontWeight: '900', margin: '10px 0 0 0' }}>
                 Tổng thanh toán: {totalPrice.toLocaleString()} đ
               </p>
@@ -212,7 +212,7 @@ function Cart({ cartItems, onRemoveFromCart, onClearCart, setView }) {
               </button>
             </form>
             
-            {/* Nút đóng X phong cách kính mờ */}
+            {/* Nút đóng X */}
             <button onClick={() => setIsCheckout(false)} style={{ position: 'absolute', top: '20px', right: '20px', cursor: 'pointer', background: 'rgba(255,255,255,0.1)', border: 'none', width: '40px', height: '40px', borderRadius: '50%', fontSize: '18px', fontWeight: '800', color: 'white' }}>X</button>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import GameDetail from './GameDetail';
 
 function GameList({ games, onAddToCart, setView, cartCount }) {
   const [selectedGame, setSelectedGame] = useState(null); 
@@ -161,41 +162,14 @@ function GameList({ games, onAddToCart, setView, cartCount }) {
         ))}
       </div>
 
-      {/* POPUP CHI TIẾT GAME (BLUR KÍNH) */}
+      {/* POPUP CHI TIẾT GAME — dùng component GameDetail riêng */}
       {selectedGame && (
-        <div style={{ 
-          position: 'fixed', top: 0, left: 0, width: '100%', height: '100%', 
-          backgroundColor: 'rgba(15, 23, 42, 0.4)', display: 'flex', justifyContent: 'center', alignItems: 'center', zIndex: 2000,
-          backdropFilter: 'blur(15px)', WebkitBackdropFilter: 'blur(15px)'
-        }}>
-          <div style={{ 
-            backgroundColor: 'rgba(15, 23, 42, 0.75)', color: '#ffffff', padding: '40px', borderRadius: '24px', 
-            maxWidth: '600px', width: '90%', position: 'relative', textAlign: 'left', 
-            boxShadow: '0 25px 50px rgba(0,0,0,0.6)', border: '1px solid rgba(255, 255, 255, 0.15)',
-            maxHeight: '90vh', overflowY: 'auto', boxSizing: 'border-box'
-          }}>
-            <h3 style={{ fontSize: '28px', fontWeight: '900', marginBottom: '20px', color: '#00f2fe', textTransform: 'uppercase', textAlign: 'center' }}>⚙️ CHI TIẾT SẢN PHẨM</h3>
-            <img src={selectedGame.image} alt={selectedGame.name} style={{ width: '100%', height: '240px', objectFit: 'cover', borderRadius: '14px', marginBottom: '25px', border: '1px solid rgba(255,255,255,0.1)' }} />
-            <h4 style={{ fontSize: '28px', fontWeight: '900', margin: '0 0 15px 0' }}>{selectedGame.name}</h4>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '16px', color: '#cbd5e1', lineHeight: '1.6' }}>
-              <p style={{ margin: 0 }}><b>📝 Mô tả game:</b> {selectedGame.description}</p>
-              <p style={{ margin: 0 }}><b>🏢 Nhà phát triển:</b> <span style={{ color: '#ffffff', fontWeight: '600' }}>{selectedGame.developer || 'Đang cập nhật'}</span></p>
-              <p style={{ margin: 0 }}><b>⭐ Đánh giá hệ thống:</b> <span style={{ color: '#ffb703', fontWeight: '700' }}>{selectedGame.rating || '4.5 / 5 ⭐'}</span></p>
-              <div style={{ backgroundColor: 'rgba(255, 255, 255, 0.05)', padding: '15px', borderRadius: '10px', marginTop: '10px', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
-                <span style={{ color: '#a78bfa', fontWeight: '800', display: 'block', marginBottom: '5px', fontSize: '15px' }}>🖥️ CẤU HÌNH YÊU CẦU:</span>
-                <span style={{ fontSize: '15px', color: '#e2e8f0' }}>{selectedGame.requirement}</span>
-              </div>
-            </div>
-            <p style={{ color: '#ef4444', fontSize: '28px', fontWeight: '900', margin: '25px 0 15px 0', textAlign: 'center' }}>
-              Giá bán: {selectedGame.isFree ? "MIỄN PHÍ" : `${selectedGame.price.toLocaleString()} đ`}
-            </p>
-            <div style={{ display: 'flex', gap: '15px', justifyContent: 'center' }}>
-              <button onClick={() => { onAddToCart(selectedGame); setSelectedGame(null); }} style={{ backgroundColor: '#ffb703', color: '#023047', padding: '14px 30px', border: 'none', borderRadius: '10px', fontSize: '16px', fontWeight: '800', cursor: 'pointer' }}>🛒 Thêm vào giỏ</button>
-              <button onClick={() => { setCheckoutGame(selectedGame); setSelectedGame(null); }} style={{ backgroundColor: '#28a745', color: 'white', padding: '14px 30px', border: 'none', borderRadius: '10px', fontSize: '16px', fontWeight: '800', cursor: 'pointer' }}>Mua ngay</button>
-            </div>
-            <button onClick={() => setSelectedGame(null)} style={{ position: 'absolute', top: '20px', right: '20px', cursor: 'pointer', background: 'rgba(255,255,255,0.1)', border: 'none', width: '40px', height: '40px', borderRadius: '50%', fontSize: '18px', fontWeight: '800', color: 'white' }}>X</button>
-          </div>
-        </div>
+        <GameDetail
+          game={selectedGame}
+          onClose={() => setSelectedGame(null)}
+          onAddToCart={(game) => { onAddToCart(game); setSelectedGame(null); }}
+          onCheckout={(game) => { setCheckoutGame(game); setSelectedGame(null); }}
+        />
       )}
 
       {/* ================= POPUP FORM THANH TOÁN (ĐÃ ĐỔI SANG PHONG CÁCH BLUR KÍNH TRONG SUỐT) ================= */}

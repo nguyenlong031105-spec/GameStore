@@ -55,7 +55,7 @@ function Auth({ onAuthSuccess }) {
     <div style={{
       display: 'flex',
       flexDirection: 'column',
-      justifyContent: 'space-between', // Đẩy phần footer xuống sát đáy màn hình một cách tự động
+      justifyContent: 'space-between', 
       alignItems: 'center',
       width: '100vw',
       height: '100vh',
@@ -63,20 +63,19 @@ function Auth({ onAuthSuccess }) {
       top: 0,
       left: 0,
       margin: 0,
-      padding: '40px 0 20px 0', // Tạo khoảng đệm trên dưới
+      padding: '40px 0 20px 0', 
       backgroundImage: 'linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(88, 28, 135, 0.8)), url("/assets/login.jpg")',
       backgroundSize: 'cover',
       backgroundPosition: 'center',
-      // Thay đổi bộ font chữ Gaming chuyên nghiệp và dày dặn hơn
       fontFamily: "'Montserrat', 'Inter', 'Segoe UI', sans-serif",
       boxSizing: 'border-box'
     }}>
       
-      {/* ================= 1. TIÊU ĐỀ SHOP CHÍNH GIỮA TRÊN CÙNG ================= */}
+      {/* TIÊU ĐỀ SHOP CHÍNH */}
       <div style={{ textAlign: 'center', width: '100%' }}>
         <h1 style={{ 
-          fontSize: '54px', // Tăng kích thước tên shop lớn hơn
-          fontWeight: '900', // Font chữ siêu đậm
+          fontSize: '54px', 
+          fontWeight: '900', 
           color: '#00f2fe', 
           textShadow: '0 4px 20px rgba(0, 242, 254, 0.7)',
           margin: 0,
@@ -87,14 +86,14 @@ function Auth({ onAuthSuccess }) {
         </h1>
       </div>
 
-      {/* ================= 2. KHUNG LAYOUT TRUNG TÂM (TĂNG MẠNH CHIỀU DÀI & CỠ CHỮ) ================= */}
+      {/* KHUNG LAYOUT TRUNG TÂM */}
       <div style={{ 
         display: 'flex', 
         gap: '50px', 
         width: '100%',
-        maxWidth: '1200px', // Mở rộng không gian bề ngang
+        maxWidth: '1200px', 
         justifyContent: 'center',
-        alignItems: 'stretch', // Khóa hai bên cao bằng khít nhau
+        alignItems: 'stretch', 
         padding: '0 30px',
         boxSizing: 'border-box'
       }}>
@@ -111,7 +110,7 @@ function Auth({ onAuthSuccess }) {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
-          minHeight: '460px' // Đặt chiều dài (chiều cao) tối thiểu lớn hơn rất nhiều so với trước
+          minHeight: '460px' 
         }}>
           <h4 style={{ color: '#a78bfa', marginTop: 0, marginBottom: '30px', fontSize: '24px', letterSpacing: '1.5px', fontWeight: '800' }}>
             📋 THÀNH VIÊN NHÓM
@@ -121,7 +120,7 @@ function Auth({ onAuthSuccess }) {
               <li key={index} style={{ 
                 padding: '18px 0', // Tăng giãn cách dòng
                 borderBottom: index !== members.length - 1 ? '1px solid rgba(255,255,255,0.08)' : 'none',
-                fontSize: '21px', // Phóng to cỡ chữ tên thành viên
+                fontSize: '21px', 
                 fontWeight: '600',
                 color: '#f8fafc',
                 display: 'block'
@@ -143,14 +142,14 @@ function Auth({ onAuthSuccess }) {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
-          minHeight: '460px' // Đảm bảo độ dài đồng nhất khớp với khung trái
+          minHeight: '460px' 
         }}>
           <h2 style={{ 
             textAlign: 'center', 
             marginTop: 0,
             marginBottom: '10px', 
             color: '#1e1b4b', 
-            fontSize: '36px', // Tăng cỡ chữ ĐĂNG NHẬP
+            fontSize: '36px', 
             fontWeight: '800' 
           }}>
             {isRegister ? 'TẠO TÀI KHOẢN' : 'ĐĂNG NHẬP'}
@@ -170,10 +169,10 @@ function Auth({ onAuthSuccess }) {
                 onChange={e => setUsername(e.target.value)} 
                 style={{ 
                   width: '100%', 
-                  padding: '16px 14px 16px 54px', // Tăng độ rộng ô nhập liệu
+                  padding: '16px 14px 16px 54px', 
                   borderRadius: '10px', 
                   border: '1px solid #cbd5e1', 
-                  fontSize: '18px', // Tăng cỡ chữ nhập vào
+                  fontSize: '18px', 
                   outline: 'none',
                   boxSizing: 'border-box',
                   backgroundColor: '#f8fafc',
@@ -252,14 +251,14 @@ function Auth({ onAuthSuccess }) {
             
             <button type="submit" style={{ 
               width: '100%', 
-              padding: '16px', // Nút bấm dày dặn, to rõ ràng
+              padding: '16px', 
               backgroundColor: '#6d28d9', 
               color: 'white', 
               border: 'none', 
               borderRadius: '10px', 
               cursor: 'pointer', 
               fontWeight: '700',
-              fontSize: '18px', // Tăng kích cỡ chữ nút bấm
+              fontSize: '18px', 
               letterSpacing: '0.5px',
               boxShadow: '0 6px 16px rgba(109, 40, 217, 0.4)'
             }}>
@@ -290,10 +289,10 @@ function Auth({ onAuthSuccess }) {
 
       </div>
 
-      {/* ================= 3. ĐOẠN FOOTER MÀU XÁM DƯỚI CÙNG MÀN HÌNH ================= */}
+      {/* ĐOẠN FOOTER MÀU XÁM DƯỚI CÙNG MÀN HÌNH */}
       <div style={{ width: '100%', textAlign: 'center', padding: '10px 0' }}>
         <p style={{ 
-          color: '#94a3b8', // Màu xám nhạt tinh tế hơn trên nền tối
+          color: '#94a3b8', 
           fontSize: '15px', 
           margin: '0 auto',
           maxWidth: '850px',
